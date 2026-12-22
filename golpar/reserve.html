@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>رزرو جا | گلپر</title>
+<meta name="description" content="صندلی خود را سر میز بلند گلپر انتخاب کنید.">
+<meta name="theme-color" content="#f2ae1c">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="reserve-page">
+<a class="skip" href="#main">رفتن به محتوای اصلی</a>
+<header class="top">
+  <a class="logo" href="index.html" aria-label="گلپر، صفحهٔ اصلی"><svg class="emblem" viewBox="0 0 100 100" aria-hidden="true" fill="currentColor"><circle cx="50" cy="50" r="4.6"/><path d="M50 50L74.9 60.3" stroke="currentColor" stroke-width="2.4"/><circle cx="79.7" cy="62.3" r="3"/><circle cx="79.6" cy="52.2" r="2.5"/><circle cx="83.8" cy="57.3" r="2.5"/><circle cx="83.6" cy="63.9" r="2.5"/><circle cx="79.1" cy="68.8" r="2.5"/><circle cx="72.5" cy="69.4" r="2.5"/><path d="M50 50L60.3 74.9" stroke="currentColor" stroke-width="2.4"/><circle cx="62.3" cy="79.7" r="3"/><circle cx="69.4" cy="72.5" r="2.5"/><circle cx="68.8" cy="79.1" r="2.5"/><circle cx="63.9" cy="83.6" r="2.5"/><circle cx="57.3" cy="83.8" r="2.5"/><circle cx="52.2" cy="79.6" r="2.5"/><path d="M50 50L39.7 74.9" stroke="currentColor" stroke-width="2.4"/><circle cx="37.7" cy="79.7" r="3"/><circle cx="47.8" cy="79.6" r="2.5"/><circle cx="42.7" cy="83.8" r="2.5"/><circle cx="36.1" cy="83.6" r="2.5"/><circle cx="31.2" cy="79.1" r="2.5"/><circle cx="30.6" cy="72.5" r="2.5"/><path d="M50 50L25.1 60.3" stroke="currentColor" stroke-width="2.4"/><circle cx="20.3" cy="62.3" r="3"/><circle cx="27.5" cy="69.4" r="2.5"/><circle cx="20.9" cy="68.8" r="2.5"/><circle cx="16.4" cy="63.9" r="2.5"/><circle cx="16.2" cy="57.3" r="2.5"/><circle cx="20.4" cy="52.2" r="2.5"/><path d="M50 50L25.1 39.7" stroke="currentColor" stroke-width="2.4"/><circle cx="20.3" cy="37.7" r="3"/><circle cx="20.4" cy="47.8" r="2.5"/><circle cx="16.2" cy="42.7" r="2.5"/><circle cx="16.4" cy="36.1" r="2.5"/><circle cx="20.9" cy="31.2" r="2.5"/><circle cx="27.5" cy="30.6" r="2.5"/><path d="M50 50L39.7 25.1" stroke="currentColor" stroke-width="2.4"/><circle cx="37.7" cy="20.3" r="3"/><circle cx="30.6" cy="27.5" r="2.5"/><circle cx="31.2" cy="20.9" r="2.5"/><circle cx="36.1" cy="16.4" r="2.5"/><circle cx="42.7" cy="16.2" r="2.5"/><circle cx="47.8" cy="20.4" r="2.5"/><path d="M50 50L60.3 25.1" stroke="currentColor" stroke-width="2.4"/><circle cx="62.3" cy="20.3" r="3"/><circle cx="52.2" cy="20.4" r="2.5"/><circle cx="57.3" cy="16.2" r="2.5"/><circle cx="63.9" cy="16.4" r="2.5"/><circle cx="68.8" cy="20.9" r="2.5"/><circle cx="69.4" cy="27.5" r="2.5"/><path d="M50 50L74.9 39.7" stroke="currentColor" stroke-width="2.4"/><circle cx="79.7" cy="37.7" r="3"/><circle cx="72.5" cy="30.6" r="2.5"/><circle cx="79.1" cy="31.2" r="2.5"/><circle cx="83.6" cy="36.1" r="2.5"/><circle cx="83.8" cy="42.7" r="2.5"/><circle cx="79.6" cy="47.8" r="2.5"/></svg><span>گلپر</span></a>
+  <button class="burger" aria-expanded="false" aria-controls="nav"><span>فهرست</span></button>
+  <nav id="nav" aria-label="فهرست اصلی"><a href="index.html#journey">سفر</a><a href="menu.html">منو</a><a href="index.html#golpar">گلپر چیست؟</a><a href="index.html#visit">نشانی</a></nav>
+  <a class="book" href="reserve.html" aria-current=page>رزرو جا</a>
+</header>
+<main id="main">
+
+<form class="reserve" novalidate>
+  <div class="r-head">
+    <h1>کجا بنشینیم؟</h1>
+    <p>میز را از بالا می‌بینید. تا شش صندلی کنار هم انتخاب کنید.</p>
+  </div>
+  <fieldset class="r-days"><legend>شب</legend><div class="days"></div></fieldset>
+  <div class="plan" role="group" aria-label="صندلی‌های میز">
+    <span class="end">آشپزخانه</span>
+    <div class="seats top-row"></div>
+    <div class="long"><div class="cloth" aria-hidden="true"></div><div class="settings" aria-hidden="true"></div></div>
+    <div class="seats bot-row"></div>
+    <span class="end">حیاط</span>
+  </div>
+  <p class="legend"><span class="k free">خالی</span><span class="k mine">جای شما</span><span class="k taken">پر</span></p>
+  <p class="err seat-err" role="alert"></p>
+  <div class="r-form">
+    <fieldset class="sets"><legend>سفره</legend>
+      <label><input type="radio" name="set" value="full" checked><span>تمام‌راه <small>هشت بشقاب، ۲٬۸۵۰٬۰۰۰ تومان</small></span></label>
+      <label><input type="radio" name="set" value="half"><span>نیم‌راه <small>پنج بشقاب، ۱٬۹۰۰٬۰۰۰ تومان</small></span></label>
+    </fieldset>
+    <div class="field"><label for="name">نام و نام خانوادگی</label><input id="name" name="name" autocomplete="name" aria-describedby="name-e"><p class="err" id="name-e"></p></div>
+    <div class="field"><label for="phone">شمارهٔ موبایل</label><input id="phone" name="phone" inputmode="tel" autocomplete="tel" dir="ltr" placeholder="۰۹۱۲ ۰۰۰ ۰۰۰۰" aria-describedby="phone-e"><p class="err" id="phone-e"></p></div>
+    <div class="field wide"><label for="note">چیزی هست که نمی‌خورید؟ <small>(اختیاری)</small></label><input id="note" name="note"></div>
+  </div>
+  <div class="sum"><p aria-live="polite" class="sum-text">هنوز صندلی انتخاب نکرده‌اید.</p><button class="btn" type="submit">ثبت رزرو</button></div>
+</form>
+<section class="ticket" hidden tabindex="-1" aria-label="رزرو ثبت شد">
+  <div class="t-card"><div class="t-plate plate"><img src="img/dish-5.webp" alt="" width="1100" height="1100"></div>
+    <div class="t-body"><h2>جای شما محفوظ است</h2><p class="t-text"></p><dl class="t-dl"></dl><button class="btn ghost t-again" type="button">تغییر رزرو</button></div></div>
+</section>
+
+</main>
+<footer class="foot">
+  <div class="cloth" aria-hidden="true"></div>
+  <div class="foot-in">
+    <a class="foot-logo" href="index.html" aria-label="گلپر، صفحهٔ اصلی"><svg class="emblem" viewBox="0 0 100 100" aria-hidden="true" fill="currentColor"><circle cx="50" cy="50" r="4.6"/><path d="M50 50L74.9 60.3" stroke="currentColor" stroke-width="2.4"/><circle cx="79.7" cy="62.3" r="3"/><circle cx="79.6" cy="52.2" r="2.5"/><circle cx="83.8" cy="57.3" r="2.5"/><circle cx="83.6" cy="63.9" r="2.5"/><circle cx="79.1" cy="68.8" r="2.5"/><circle cx="72.5" cy="69.4" r="2.5"/><path d="M50 50L60.3 74.9" stroke="currentColor" stroke-width="2.4"/><circle cx="62.3" cy="79.7" r="3"/><circle cx="69.4" cy="72.5" r="2.5"/><circle cx="68.8" cy="79.1" r="2.5"/><circle cx="63.9" cy="83.6" r="2.5"/><circle cx="57.3" cy="83.8" r="2.5"/><circle cx="52.2" cy="79.6" r="2.5"/><path d="M50 50L39.7 74.9" stroke="currentColor" stroke-width="2.4"/><circle cx="37.7" cy="79.7" r="3"/><circle cx="47.8" cy="79.6" r="2.5"/><circle cx="42.7" cy="83.8" r="2.5"/><circle cx="36.1" cy="83.6" r="2.5"/><circle cx="31.2" cy="79.1" r="2.5"/><circle cx="30.6" cy="72.5" r="2.5"/><path d="M50 50L25.1 60.3" stroke="currentColor" stroke-width="2.4"/><circle cx="20.3" cy="62.3" r="3"/><circle cx="27.5" cy="69.4" r="2.5"/><circle cx="20.9" cy="68.8" r="2.5"/><circle cx="16.4" cy="63.9" r="2.5"/><circle cx="16.2" cy="57.3" r="2.5"/><circle cx="20.4" cy="52.2" r="2.5"/><path d="M50 50L25.1 39.7" stroke="currentColor" stroke-width="2.4"/><circle cx="20.3" cy="37.7" r="3"/><circle cx="20.4" cy="47.8" r="2.5"/><circle cx="16.2" cy="42.7" r="2.5"/><circle cx="16.4" cy="36.1" r="2.5"/><circle cx="20.9" cy="31.2" r="2.5"/><circle cx="27.5" cy="30.6" r="2.5"/><path d="M50 50L39.7 25.1" stroke="currentColor" stroke-width="2.4"/><circle cx="37.7" cy="20.3" r="3"/><circle cx="30.6" cy="27.5" r="2.5"/><circle cx="31.2" cy="20.9" r="2.5"/><circle cx="36.1" cy="16.4" r="2.5"/><circle cx="42.7" cy="16.2" r="2.5"/><circle cx="47.8" cy="20.4" r="2.5"/><path d="M50 50L60.3 25.1" stroke="currentColor" stroke-width="2.4"/><circle cx="62.3" cy="20.3" r="3"/><circle cx="52.2" cy="20.4" r="2.5"/><circle cx="57.3" cy="16.2" r="2.5"/><circle cx="63.9" cy="16.4" r="2.5"/><circle cx="68.8" cy="20.9" r="2.5"/><circle cx="69.4" cy="27.5" r="2.5"/><path d="M50 50L74.9 39.7" stroke="currentColor" stroke-width="2.4"/><circle cx="79.7" cy="37.7" r="3"/><circle cx="72.5" cy="30.6" r="2.5"/><circle cx="79.1" cy="31.2" r="2.5"/><circle cx="83.6" cy="36.1" r="2.5"/><circle cx="83.8" cy="42.7" r="2.5"/><circle cx="79.6" cy="47.8" r="2.5"/></svg><span>گلپر</span></a>
+    <dl>
+      <div><dt>نشانی</dt><dd>تهران، خیابان سی‌تیر، کوچهٔ نارنج، پلاک ۸</dd></div>
+      <div><dt>ساعت</dt><dd>شنبه تا پنجشنبه، ۱۹ تا ۲۴. جمعه‌ها تعطیل است.</dd></div>
+      <div><dt>تماس</dt><dd><a href="mailto:salam@golpar.example" dir="ltr">salam@golpar.example</a></dd></div>
+    </dl>
+    <p class="credit">طراحی و پیاده‌سازی توسط <a href="https://ravand.dev" target="_blank" rel="noopener">Ravand</a></p>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
