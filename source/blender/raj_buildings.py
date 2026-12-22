@@ -315,7 +315,7 @@ def library():
     for y in (0, 4.6, 9.2, 13.8):
         for b in (1, 2):
             if y < 5 and b == 1 or y < 1: continue
-            box('col', (.3, .3, 5.4), (-5.12 + b * 3.95, y, 2.7), pl)
+            box('col', (.28, .3, 5.3), (-5.12 + b * 3.95, y, 2.65), pl)
     wood = mat('wood', '#7a5130', .4, color2='#a57346', nscale=2.4); dk = mat('dk', '#2b2f36', .5)
     cols = [mat('b%d' % i, c, .7) for i, c in enumerate(['#1f3fb8', '#8c3b2c', '#d8c9a4', '#33563f', '#c98f3e', '#e8e2d2', '#3a2a2a', '#5c7fc0', '#b5b0a4'])]
     rng = random.Random(7)

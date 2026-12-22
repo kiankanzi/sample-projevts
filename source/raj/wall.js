@@ -129,7 +129,7 @@ export class Wall {
       const cp = Math.cos(tip[q]), tp = Math.sin(tip[q]), c = Math.cos(yaw[q]), s = Math.sin(yaw[q]), w = 1 - ss(.55, 1, op), k = q * 16; shut += w > .02;
       // turning bricks step forward a little so they clear their neighbours
       const out = z + .1 * Math.abs(s);
-arr[k] = c * w; arr[k + 1] = 0; arr[k + 2] = -s * w; arr[k + 3] = 0; arr[k + 4] = s * tp; arr[k + 5] = cp * w; arr[k + 6] = c * tp; arr[k + 7] = 0; arr[k + 8] = s * cp * w; arr[k + 9] = -tp; arr[k + 10] = c * cp * w; arr[k + 11] = 0; arr[k + 12] = X[q]; arr[k + 13] = Y[q]; arr[k + 14] = out; arr[k + 15] = 1;
+      arr[k] = c * w; arr[k + 1] = 0; arr[k + 2] = -s * w; arr[k + 3] = 0; arr[k + 4] = s * tp * w; arr[k + 5] = cp * w; arr[k + 6] = c * tp * w; arr[k + 7] = 0; arr[k + 8] = s * cp * w; arr[k + 9] = -tp * w; arr[k + 10] = c * cp * w; arr[k + 11] = 0; arr[k + 12] = X[q]; arr[k + 13] = Y[q]; arr[k + 14] = out; arr[k + 15] = 1;
     }
     this.first = false; this.m.instanceMatrix.needsUpdate = true;
     const o = oa + (ob - oa) * t; this.mortar.material.opacity = this.see ? this.see(o) : 1 - ss(.12, .5, o); this.mortar.visible = this.mortar.material.opacity > .01;
