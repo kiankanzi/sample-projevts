@@ -200,4 +200,4 @@ fieldset{border:0;padding:0;min-width:0}legend,.field label{font-weight:600;padd
   .steps li{width:94%;grid-template-columns:1fr;padding:1rem 1.2rem}.steps li:nth-child(even){margin-inline-start:6%}.steps li span{grid-row:auto;grid-column:1}
   .start{grid-template-columns:1fr}.paint{position:relative;top:0;height:62svh;min-height:24rem}.start form,.sent{padding:3rem var(--pad)}.kinds{grid-template-columns:1fr 1fr}
 }
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:.01ms!important;transition-delay:0s!important;animation:none!important}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}

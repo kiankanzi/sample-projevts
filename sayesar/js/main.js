@@ -125,7 +125,7 @@
     if (inside || y < vh * .3) top.classList.remove('away', 'solid');
     else if (y > last + 2) top.classList.add('away');
     else if (y < last - 2) { top.classList.remove('away'); top.classList.add('solid'); }
-    if (bar) top.style.setProperty('--bar', getComputedStyle(bar).backgroundColor);
+    if (bar) { const c = getComputedStyle(bar).backgroundColor; top.style.setProperty('--bar', /, 0\)$/.test(c) ? getComputedStyle(document.body).backgroundColor : c); }
     last = y;
   };
   if (gift) cast();

@@ -1,0 +1,13 @@
+{
+  "name": "five-persian-websites-source",
+  "private": true,
+  "scripts": {
+    "build": "npm run build:raj && npm run build:tahvil",
+    "build:raj": "esbuild raj/wall.js --bundle --minify --format=iife --global-name=RajWall --outfile=../raj/js/wall.js",
+    "build:tahvil": "esbuild tahvil/watch.js --bundle --minify --format=iife --global-name=Tahvil --charset=utf8 --outfile=../tahvil/js/watch.js"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "three": "0.188.0"
+  }
+}

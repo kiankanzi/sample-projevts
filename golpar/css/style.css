@@ -301,4 +301,4 @@ legend{font-weight:700;padding:0;margin-bottom:.6rem}
   .ticket{padding-top:9rem}.t-card{overflow:visible}
 }
 @media (max-height:640px) and (min-width:861px){.about{bottom:15vh}.about .ing{display:none}}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition-duration:.01ms!important;animation:none!important}.plate img{transform:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}.plate img{transform:none}}
