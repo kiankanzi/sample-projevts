@@ -301,5 +301,6 @@ legend{font-weight:700;padding:0;margin-bottom:.6rem}
   .t-body{padding-inline:1.5rem}
   .ticket{padding-top:9rem}.t-card{overflow:visible}
 }
+@media (min-width:600px) and (max-width:860px){.hero{padding-top:9.4rem}}
 @media (max-height:640px) and (min-width:861px){.about{bottom:15vh}.about .ing{display:none}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}.plate img{transform:none}}

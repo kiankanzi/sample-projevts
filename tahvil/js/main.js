@@ -52,7 +52,7 @@ if(stage&&gl){
   const west=Math.sin(f)<0,c1=$('.c1');
   const fit=()=>{const w=innerWidth,H=innerHeight,m=Math.max(1,1.6*H/w),col=Math.min(27*parseFloat(getComputedStyle(root).fontSize),w*.34)+Math.min(77,Math.max(19,w*.044))+36,a=Math.abs(Math.sin(f)),d=64+(1-a)*34,mm=q=>37*64/q*H/900/m;
     const x=2*Math.min(w*.86,col+(20.5-14.6*a)*mm(d))/w-1;Object.assign(DESK[1],{d,tx:tip[0],ty:tip[1],x:west?x:-x,rx:-.2,ry:-.2,s:west?.44:.56});DESK[2].x=Math.min(.72,2*(col+20.6*mm(80))/w-1);
-    const low=H<780;Object.assign(DESK[3],{d:low?300:262,x:low?-.16:-.02,y:low?-.28:-.2});DESK.m=m;c1.classList.toggle('dark',west&&!phone());c1.classList.toggle('west',west)};fit();addEventListener('resize',fit);
+    const low=H<780;Object.assign(DESK[3],{d:low?300:m>1.5?200:262,x:low?-.16:-.02,y:low?-.28:-.2});DESK.m=m;c1.classList.toggle('dark',west&&!phone());c1.classList.toggle('west',west)};fit();addEventListener('resize',fit);
   const prog=()=>clamp(-stage.getBoundingClientRect().top/(stage.offsetHeight-innerHeight))*(ch.length-1);
   const before=t=>{
     const P=phone()?PHONE:DESK,p=prog(),i=Math.min(ch.length-2,Math.floor(p)),k=smooth(clamp((p-i-.24)/.52)),a={...BASE,...P[i]},b={...BASE,...P[i+1]},o={};
@@ -99,7 +99,7 @@ if(cfg){
   const put=()=>{post.src=`img/w-${v('dial')}.webp`;const a=$('.arm img');if(a)a.src=post.src;W&&W.set({dial:v('dial'),strap:v('strap'),metal:v('metal')});price()};
   F.addEventListener('change',e=>{if(e.target.name==='view'){const k=e.target.value;if(k==='front'){tx=-.12;ty=.32}else if(k==='back'){tx=.06;ty=Math.PI-.2}else{tx=.32;ty=1}vy=0}else put()});put();
   if(gl){root.classList.add('live');
-    const before=()=>{const k=v('view'),P=innerWidth<=760;if(!drag){ty+=vy;vy*=.94}const e=calm?1:.09;rx+=(tx-rx)*e;ry+=(ty-ry)*e;ex+=((k==='open'?1:0)-ex)*(calm?1:.06);const back=Math.cos(ry)<.25||k!=='front';st+=((back?0:1)-st)*(calm?1:.12);const D=P?205:172;dd+=((k==='open'?(P?520:340):D)-dd)*(dd?(calm?1:.07):1);Object.assign(W.p,{x:0,y:P?-.03:-.02,rx,ry,rz:0,tx:0,ty:0,d:dd,ex,strap:st})};
+    const before=()=>{const k=v('view'),P=innerWidth<=760;if(!drag){ty+=vy;vy*=.94}const e=calm?1:.09;rx+=(tx-rx)*e;ry+=(ty-ry)*e;ex+=((k==='open'?1:0)-ex)*(calm?1:.06);const back=Math.cos(ry)<.25||k!=='front';st+=((back?0:1)-st)*(calm?1:.12);const A=pic.clientWidth/pic.clientHeight,D=P?205:172*Math.max(1,.89/A);dd+=((k==='open'?(P?520:340*Math.max(1,1.14/A)):D)-dd)*(dd?(calm?1:.07):1);Object.assign(W.p,{x:0,y:P?-.03:-.02,rx,ry,rz:0,tx:0,ty:0,d:dd,ex,strap:st})};
     pic.addEventListener('pointerdown',e=>{drag=[e.clientX,e.clientY,tx,ty];vy=0;pic.setPointerCapture(e.pointerId)});
     pic.addEventListener('pointermove',e=>{if(!drag)return;const n=drag[3]+(e.clientX-drag[0])*.0085;vy=(n-ty)*.5;ty=n;if(e.pointerType==='mouse')tx=clamp(drag[2]+(e.clientY-drag[1])*.006,-1.1,1.1)});
     ['pointerup','pointercancel'].forEach(k=>pic.addEventListener(k,()=>{drag=null}));

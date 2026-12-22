@@ -19,6 +19,15 @@ def gear(name, n, r, dep, th, m, spokes=5, hub=.22, bore=.07, rim=.86, wire=0):
     return plate2d(name, out, holes, th, m, bevel=th * .16)
 
 
+def curve(p, n=8):
+    """the same outline, rounded (Catmull-Rom)"""
+    P = [np.array(q, float) for q in [p[0]] + list(p) + [p[-1]]]; out = []
+    for i in range(1, len(P) - 2):
+        a, b, c, d = P[i - 1:i + 3]
+        for k in range(n): t = k / n; q = .5 * (2 * b + (c - a) * t + (2 * a - 5 * b + 4 * c - d) * t * t + (3 * b - a - 3 * c + d) * t ** 3); out.append((max(0, q[0]), q[1]))
+    return out + [tuple(p[-1])]
+
+
 def bench(col='#28324a', rough=.5):
     m = mat('bench', col, rough, bump=.05, bscale=9); box('floor', (60, 60, .2), (0, 0, -.1), m); return m
 
@@ -142,11 +151,11 @@ def haftsin():
         o = lathe('ap', [(0, .28), (.1, .2), (.35, .08), (.68, .14), (.95, .55), (.98, .95), (.8, 1.32), (.48, 1.47), (.2, 1.42), (.06, 1.28), (0, 1.22)], ap, 90, .05, r); o.scale = (s, s, s); o.location = (x, y, -.04); o.rotation_euler = (random.uniform(-.15, .15), random.uniform(-.15, .15), r); tube('st', [(x, y, 1.18 * s), (x + .04, y, 1.45 * s), (x + .14, y, 1.75 * s)], .035, stem)
     co = spun('coin', '#e3b252', .28)
     for i in range(26): o = lathe('co', [(0, 0), (.33, 0), (.36, .02), (.36, .06), (.33, .08), (.3, .06), (0, .06)], co, 50); k = i % 13; o.location = (4.0 + random.gauss(0, .5), -2.3 + random.gauss(0, .42), .04 + .035 * (i // 6)); o.rotation_euler = (random.uniform(-.12, .12), random.uniform(-.12, .12), 0)
-    wax = mat('wax', '#f3f5fa', .4, sss=.6, sss_r=(1, .7, .5), sss_s=.3); fl = bpy.data.materials.new('fl'); fl.use_nodes = True; q = fl.node_tree.nodes['Principled BSDF']; q.inputs['Emission Color'].default_value = (1, .55, .18, 1); q.inputs['Emission Strength'].default_value = 26
+    wax = mat('wax', '#f3f5fa', .4, sss=.6, sss_r=(1, .7, .5), sss_s=.3); fl = bpy.data.materials.new('fl'); fl.use_nodes = True; q = fl.node_tree.nodes['Principled BSDF']; q.inputs['Base Color'].default_value = (0, 0, 0, 1); q.inputs['Emission Color'].default_value = (1, .5, .12, 1); q.inputs['Emission Strength'].default_value = 1.9; core = fl.copy(); core.node_tree.nodes['Principled BSDF'].inputs['Emission Color'].default_value = (1, .86, .5, 1)
     sil = spun('sil', '#dbe1e8', .18)
-    for x, y, h in ((3.1, 2.3, 3.0), (4.3, 2.75, 2.35)):
-        lathe('ch', [(0, 0), (.7, 0), (.72, .06), (.3, .16), (.12, .3), (.1, .75), (.22, .85), (.36, .95), (.36, 1.02), (0, 1.02)], sil, 80).location = (x, y, 0); lathe('wx', [(0, 1), (.21, 1), (.2, 1 + h), (.1, 1.02 + h), (0, 1 + h)], wax, 50).location = (x, y, 0); f = ball('f', fl, .1, 3); f.scale = (.8, .8, 2.3); f.location = (x, y, h + 1.32); point((x, y, h + 1.4), 26, '#ffb060', .12)
-    lathe('bw', [(0, .06), (.7, .06), (1.15, .4), (1.38, 1.0), (1.2, 1.62), (.98, 1.86), (1.04, 1.95), (.98, 1.95), (.92, 1.86), (1.14, 1.6), (1.31, 1.0), (1.09, .45), (.66, .12), (0, .12)], gl, 140).location = (6.1, .4, 0); lathe('wt', [(0, .125), (.655, .125), (1.085, .455), (1.3, 1.0), (1.17, 1.5), (0, 1.5)], wat, 140).location = (6.1, .4, 0)
+    for x, y, h in ((3.1, 2.3, 2.45), (4.3, 2.75, 1.85)):
+        lathe('ch', [(0, 0), (.7, 0), (.72, .06), (.3, .16), (.12, .3), (.1, .75), (.22, .85), (.36, .95), (.36, 1.02), (0, 1.02)], sil, 80).location = (x, y, 0); lathe('wx', [(0, 1), (.21, 1), (.2, 1 + h), (.1, 1.02 + h), (0, 1 + h)], wax, 50).location = (x, y, 0); tube('wick', [(x, y, h + 1), (x + .01, y, h + 1.1), (x + .03, y, h + 1.17)], .014, stem); FL = curve([(0, 0), (.06, .05), (.095, .15), (.08, .28), (.04, .44), (0, .6)]); lathe('f', FL, fl, 40).location = (x, y, h + 1.06); lathe('fc', [(a * .55, b * .55) for a, b in FL], core, 40).location = (x - .02, y - .12, h + 1.09); point((x, y, h + 1.35), 26, '#ffb060', .12)
+    lathe('bw', curve([(0, .06), (.7, .06), (1.15, .4), (1.38, 1.0), (1.2, 1.62), (.98, 1.86), (1.04, 1.95), (.98, 1.95), (.92, 1.86), (1.14, 1.6), (1.31, 1.0), (1.09, .45), (.66, .12), (0, .12)]), gl, 140).location = (6.1, .4, 0); lathe('wt', curve([(0, .125), (.655, .125), (1.085, .455), (1.3, 1.0), (1.17, 1.5)]) + [(0, 1.5)], wat, 140).location = (6.1, .4, 0)
     fi = mat('fish', '#ef5a1c', .25, coat=.8, sss=.3, sss_r=(1, .3, .1)); b = ball('fi', fi, .2, 4); b.scale = (2.0, .75, 1); b.location = (6.05, .3, .95); b.rotation_euler = (0, .12, .5); t = mesh('tl', [(0, 0, 0), (.42, .08, .26), (.34, 0, 0), (.42, -.06, -.22)], [(0, 1, 2), (0, 2, 3)], fi, smooth=False); t.location = (6.05 - .33, .3 - .18, 1.0); t.rotation_euler = (0, 0, math.pi + .5)
     eg = [mat('e%d' % i, c, .3, coat=.5, sss=.2) for i, c in enumerate(('#2747c8', '#f4f6f8', '#2b9da6'))]
     for i, (x, y) in enumerate(((-.9, 1.9), (0, 2.45), (.75, 1.85))): o = ball('eg', eg[i], .52, 4); o.scale = (.8, .8, 1.05); o.location = (x - 1.2, y + .3, .5); o.rotation_euler = (.1 * i, .15, 0)
