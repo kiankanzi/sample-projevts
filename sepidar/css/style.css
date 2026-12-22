@@ -321,7 +321,7 @@ details p{max-width:42em;padding:.5rem 0 .4rem}
   .imp-txt{background:var(--mint);margin:0 calc(-1*var(--pad)) -1.2rem;padding:1rem var(--pad) 1.2rem}
   .shade{grid-template-columns:minmax(0,1fr);padding:4.5rem 0 0}.shade-txt{padding:0 var(--pad)}.shade-pic{border-radius:0;height:19rem}.half .mouth{width:300%;left:-100%;top:10%}.sh span{height:4.6rem}.shade fieldset{gap:.2rem}
   .faq{grid-template-columns:1fr;padding:4rem var(--pad) 8rem}.faq img{max-width:16rem}
-  .appt{display:flex;flex-direction:column;align-items:stretch;gap:0;padding-bottom:7rem}.appt-f{display:contents}.card{position:relative;top:0;margin-top:2.4rem}.who-f,.go{order:2}.go{align-self:flex-start}.days{grid-template-columns:repeat(5,minmax(0,1fr))}.days small{font-size:.86rem}.card .mouth{width:74%;margin:auto}.card-t{width:34%;font-size:.95rem}
+  .appt{display:flex;flex-direction:column;align-items:stretch;gap:0;padding-bottom:7rem}.appt-f{display:contents}.card{position:relative;top:0;margin-top:2.4rem}.who-f,.go{order:2}.go{align-self:flex-start}.days{grid-template-columns:repeat(5,minmax(0,1fr))}.days small{font-size:.86rem}.card{padding-inline:.7rem}.card dl{padding:0 1rem}.card .mouth{width:100%}.card-t{font-size:1.2rem}.hours{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}.hours span{padding-inline:0;text-align:center}.hours p{grid-column:1/-1}.card-t{width:34%;font-size:.95rem}
 }
 @media (max-height:760px) and (min-width:761px){.wait h2{font-size:3rem}.cost output{font-size:4.6rem}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.tooth[aria-pressed=true]::before{transform:scale(1.1)}}
