@@ -50,7 +50,7 @@
     const c = [0, 1, 2].map(k => Math.round(S ? S[3][k] : mix(A[3][k], B[3][k], g)));
     st.setProperty('--oc', `rgb(${c})`); st.setProperty('--og', `rgb(${c} / ${v(4)})`); orb.classList.toggle('moon', !!(S ? S[5] : a === 4));
     st.setProperty('--panel', `rgb(${[0, 1, 2].map(k => Math.round(mix(panels[a][k], panels[Math.min(4, a + 1)][k], g)))})`);
-    st.setProperty('--sink', clamp(p * 5 / .95) ** 1.5 * 62);
+    st.setProperty('--sink', clamp(p * 5 / .95) ** 1.5 * 74);
     st.setProperty('--lead', clamp(1 - p * 16)); st.setProperty('--p', p);
     hours.forEach((li, k) => {
       const c0 = k + .56, d = Math.abs(p * 5 - c0);
