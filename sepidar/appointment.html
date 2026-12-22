@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>نوبت، سپیدار</title>
+<meta name="description" content="نوبت دندانپزشکی در کلینیک سپیدار شیراز. دلیل، روز و ساعت را انتخاب کنید.">
+<meta name="theme-color" content="#BFE8D2">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/teeth.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body class="book-p">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="sore" color-interpolation-filters="sRGB"><feColorMatrix values=".25 .5 .23 0 .02  .05 .32 .06 0 -.02  .05 .22 .1 0 -.02  0 0 0 1 0"/></filter></svg><style>.tooth[aria-pressed=true] i{filter:url(#sore)}</style>
+<a class="skip" href="#main">رفتن به متن</a>
+<header class="top">
+  <a class="logo" href="index.html" aria-label="سپیدار، صفحهٔ اصلی"><svg class="mark" viewBox="0 0 134 104" aria-hidden="true"><path fill="currentColor" d="M106 54V23C106 5 116.1 5 118.0 14C119.9 5 130 5 130 23V54ZM77 54V23C77 5 87.1 5 89.0 14C90.9 5 101 5 101 23V54ZM48 54V23C48 5 58.1 5 60.0 14C61.9 5 72 5 72 23V54ZM48 48H122Q130 48 130 56Q130 64 122 64H48Z"/><path fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" d="M56 56C56 108 12 108 12 58"/></svg><span>سپیدار</span></a>
+  <button class="burger" aria-expanded="false" aria-controls="nav">فهرست</button>
+  <nav id="nav" aria-label="فهرست اصلی"><a href="treatments.html">درمان‌ها و قیمت‌ها</a><a href="index.html#doctors">دندانپزشک‌ها</a><a href="index.html#visit">نشانی و ساعت</a></nav>
+  <a class="btn book" href="appointment.html" aria-current=page>نوبت بگیرید</a>
+</header>
+<main id="main">
+
+<form class="appt" novalidate>
+  <div class="appt-f">
+    <h1>نوبت بگیرید</h1>
+    <fieldset class="why-f"><legend>برای چه می‌آیید؟</legend><div class="opts"><label><input type="radio" name="r" value="checkup" data-m="30" checked><span>چکاپ</span></label><label><input type="radio" name="r" value="pain" data-m="40"><span>درد دارم</span></label><label><input type="radio" name="r" value="fill" data-m="60"><span>ترمیم یا روکش</span></label><label><input type="radio" name="r" value="root" data-m="90"><span>عصب‌کشی</span></label><label><input type="radio" name="r" value="scale" data-m="45"><span>جرم‌گیری</span></label><label><input type="radio" name="r" value="implant" data-m="40"><span>ایمپلنت</span></label><label><input type="radio" name="r" value="look" data-m="45"><span>زیبایی</span></label><label><input type="radio" name="r" value="kid" data-m="40"><span>دندان بچه</span></label></div>
+    <label class="check"><input type="checkbox" name="fear"><span>از دندانپزشکی می‌ترسم. ده دقیقه بیشتر وقت بگذارید.</span></label></fieldset>
+    <fieldset class="day-f"><legend>چه روزی؟</legend><div class="days"></div></fieldset>
+    <fieldset class="hour-f"><legend>چه ساعتی؟</legend><div class="hours" aria-live="polite"></div></fieldset>
+    <fieldset class="who-f"><legend>به چه نامی؟</legend>
+      <div class="fld"><label for="name">نام و نام خانوادگی</label><input id="name" name="name" autocomplete="name" aria-describedby="e-name"><p class="err" id="e-name"></p></div>
+      <div class="fld"><label for="phone">شمارهٔ موبایل</label><input id="phone" name="phone" inputmode="tel" autocomplete="tel" dir="ltr" aria-describedby="e-phone"><p class="err" id="e-phone"></p></div>
+    </fieldset>
+    <button class="btn go">نوبت را ثبت کنید</button>
+  </div>
+  <aside class="card" aria-label="خلاصهٔ نوبت">
+    <div class="card-m"><div class="mouth mini" role=group aria-label="دندانی که مشکل دارد"><div class="throat"></div><div class="jaw jaw-up"><div class="gum"></div><button type="button" class="tooth t-up-right-8" data-k="up-right-8" data-n="عقل، بالا چپ" aria-label="عقل، بالا چپ" aria-pressed="false" tabindex="-1"><i></i></button><button type="button" class="tooth t-up-right-7" data-k="up-right-7" data-n="آسیای بزرگِ دوم، بالا چپ" aria-label="آسیای بزرگِ دوم، بالا چپ" aria-pressed="false" tabindex="-1"><i></i></button><button type="button" class="tooth t-up-right-6" data-k="up-right-6" data-n="آسیای بزرگِ اول، بالا چپ" aria-label="آسیای بزرگِ اول، بالا چپ" aria-pressed="false" tabindex="-1"><i></i></button><button type="button" class="tooth t-up-right-5" data-k="up-right-5" data-n="آسیای کوچکِ دوم، بالا چپ" aria-label="آسیای کوچکِ دوم، بالا چپ" aria-pressed="false" tabindex="-1"><i></i></button><button type="button" class="tooth t-up-right-4" data-k="up-right-4" data-n="آسیای کوچکِ اول، بالا چپ" aria-label="آسیای کوچکِ اول، بالا چپ" aria-pressed="false" tabindex="-1"><i></i></button><button type="button" class="tooth t-up-right-3" data-k="up-right-3" data-n="نیش، بالا چپ" aria-label="نیش، بالا چپ" aria-pressed="false" tabindex="-1"><i></i></button><button type="button" class="tooth t-up-right-2" data-k="up-right-2" data-n="پیشِ کناری، بالا چپ" aria-label="پیشِ کناری، بالا چپ" aria-pressed="false" tabindex="-1"><i></i></button><button type="button" class="tooth t-up-right-1" data-k="up-right-1" data-n="پیشِ وسط، بالا چپ" aria-label="پیشِ وسط، بالا چپ" aria-pressed="false" tabindex="-1"><i></i></button><button type="button" class="tooth t-up-left-1" data-k="up-left-1" data-n="پیشِ وسط، بالا راست" aria-label="پیشِ وسط، بالا راست" aria-pressed="false" tabindex="-1"><i></i></button><button type="button" class="tooth t-up-left-2" data-k="up-left-2" data-n="پیشِ کناری، بالا راست" aria-label="پیشِ کناری، بالا راست" aria-pressed="false" tabindex="-1"><i></i></button><button type="button" class="tooth t-up-left-3" data-k="up-left-3" data-n="نیش، بالا راست" aria-label="نیش، بالا راست" aria-pressed="false" tabindex="-1"><i></i></button><button type="button" class="tooth t-up-left-4" data-k="up-left-4" data-n="آسیای کوچکِ اول، بالا راست" aria-label="آسیای کوچکِ اول، بالا راست" aria-pressed="false" tabindex="-1"><i></i></button><button type="button" class="tooth t-up-left-5" data-k="up-left-5" data-n="آسیای کوچکِ دوم، بالا راست" aria-label="آسیای کوچکِ دوم، بالا راست" aria-pressed="false" tabindex="-1"><i></i></button><button type="button" class="tooth t-up-left-6" data-k="up-left-6" data-n="آسیای بزرگِ اول، بالا راست" aria-label="آسیای بزرگِ اول، بالا راست" aria-pressed="false" tabindex="-1"><i></i></button><button type="button" class="tooth t-up-left-7" data-k="up-left-7" data-n="آسیای بزرگِ دوم، بالا راست" aria-label="آسیای بزرگِ دوم، بالا راست" aria-pressed="false" tabindex="-1"><i></i></button><button type="button" class="tooth t-up-left-8" data-k="up-left-8" data-n="عقل، بالا راست" aria-label="عقل، بالا راست" aria-pressed="false" tabindex="-1"><i></i></button></div><div class="jaw jaw-lo"><div class="gum"></div><button type="button" class="tooth t-lo-right-8" data-k="lo-right-8" data-n="عقل، پایین چپ" aria-label="عقل، پایین چپ" aria-pressed="false" tabindex="-1"><i></i></button><button type="button" class="tooth t-lo-right-7" data-k="lo-right-7" data-n="آسیای بزرگِ دوم، پایین چپ" aria-label="آسیای بزرگِ دوم، پایین چپ" aria-pressed="false" tabindex="-1"><i></i></button><button type="button" class="tooth t-lo-right-6" data-k="lo-right-6" data-n="آسیای بزرگِ اول، پایین چپ" aria-label="آسیای بزرگِ اول، پایین چپ" aria-pressed="false" tabindex="-1"><i></i></button><button type="button" class="tooth t-lo-right-5" data-k="lo-right-5" data-n="آسیای کوچکِ دوم، پایین چپ" aria-label="آسیای کوچکِ دوم، پایین چپ" aria-pressed="false" tabindex="-1"><i></i></button><button type="button" class="tooth t-lo-right-4" data-k="lo-right-4" data-n="آسیای کوچکِ اول، پایین چپ" aria-label="آسیای کوچکِ اول، پایین چپ" aria-pressed="false" tabindex="-1"><i></i></button><button type="button" class="tooth t-lo-right-3" data-k="lo-right-3" data-n="نیش، پایین چپ" aria-label="نیش، پایین چپ" aria-pressed="false" tabindex="-1"><i></i></button><button type="button" class="tooth t-lo-right-2" data-k="lo-right-2" data-n="پیشِ کناری، پایین چپ" aria-label="پیشِ کناری، پایین چپ" aria-pressed="false" tabindex="-1"><i></i></button><button type="button" class="tooth t-lo-right-1" data-k="lo-right-1" data-n="پیشِ وسط، پایین چپ" aria-label="پیشِ وسط، پایین چپ" aria-pressed="false" tabindex="-1"><i></i></button><button type="button" class="tooth t-lo-left-1" data-k="lo-left-1" data-n="پیشِ وسط، پایین راست" aria-label="پیشِ وسط، پایین راست" aria-pressed="false" tabindex="-1"><i></i></button><button type="button" class="tooth t-lo-left-2" data-k="lo-left-2" data-n="پیشِ کناری، پایین راست" aria-label="پیشِ کناری، پایین راست" aria-pressed="false" tabindex="-1"><i></i></button><button type="button" class="tooth t-lo-left-3" data-k="lo-left-3" data-n="نیش، پایین راست" aria-label="نیش، پایین راست" aria-pressed="false" tabindex="-1"><i></i></button><button type="button" class="tooth t-lo-left-4" data-k="lo-left-4" data-n="آسیای کوچکِ اول، پایین راست" aria-label="آسیای کوچکِ اول، پایین راست" aria-pressed="false" tabindex="-1"><i></i></button><button type="button" class="tooth t-lo-left-5" data-k="lo-left-5" data-n="آسیای کوچکِ دوم، پایین راست" aria-label="آسیای کوچکِ دوم، پایین راست" aria-pressed="false" tabindex="-1"><i></i></button><button type="button" class="tooth t-lo-left-6" data-k="lo-left-6" data-n="آسیای بزرگِ اول، پایین راست" aria-label="آسیای بزرگِ اول، پایین راست" aria-pressed="false" tabindex="-1"><i></i></button><button type="button" class="tooth t-lo-left-7" data-k="lo-left-7" data-n="آسیای بزرگِ دوم، پایین راست" aria-label="آسیای بزرگِ دوم، پایین راست" aria-pressed="false" tabindex="-1"><i></i></button><button type="button" class="tooth t-lo-left-8" data-k="lo-left-8" data-n="عقل، پایین راست" aria-label="عقل، پایین راست" aria-pressed="false" tabindex="-1"><i></i></button></div></div><p class="card-t">اگر دندان خاصی است، نشانش دهید.</p></div>
+    <dl><div><dt>برای</dt><dd class="c-r"></dd></div><div><dt>با</dt><dd class="c-d"></dd></div><div><dt>روز</dt><dd class="c-day"></dd></div><div><dt>ساعت</dt><dd class="c-h"></dd></div></dl>
+  </aside>
+</form>
+<section class="done" hidden tabindex="-1" aria-live="polite">
+  <h1>منتظرتان هستیم.</h1><p class="done-t"></p>
+  <ul><li>دو ساعت پیش از نوبت چیزی بخورید. با شکمِ خالی بی‌حسی حالتان را بد می‌کند.</li><li>عکس‌های قبلی را بیاورید تا دوباره عکس نگیریم.</li><li>برای جابه‌جا کردن نوبت، به پیامک ما پاسخ دهید.</li></ul>
+  <p class="done-a"><a class="btn ics" download="sepidar.ics" href="#">افزودن به تقویم</a> <a class="lnk" href="index.html">برگشت به صفحهٔ اصلی</a></p>
+</section>
+
+</main>
+<footer class="foot">
+  <svg class="bite" viewBox="0 0 1200 84" preserveAspectRatio="none" aria-hidden="true"><path class="t" d="M2 10V56C2 84 73 84 73 56V10ZM77 10V68C77 88 148 88 148 68V10ZM152 10V62C152 86 223 86 223 62V10ZM227 10V56C227 84 298 84 298 56V10ZM302 10V68C302 88 373 88 373 68V10ZM377 10V62C377 86 448 86 448 62V10ZM452 10V56C452 84 523 84 523 56V10ZM527 10V68C527 88 598 88 598 68V10ZM602 10V62C602 86 673 86 673 62V10ZM677 10V56C677 84 748 84 748 56V10ZM752 10V68C752 88 823 88 823 68V10ZM827 10V62C827 86 898 86 898 62V10ZM902 10V56C902 84 973 84 973 56V10ZM977 10V68C977 88 1048 88 1048 68V10ZM1052 10V62C1052 86 1123 86 1123 62V10ZM1127 10V56C1127 84 1198 84 1198 56V10Z"/><path class="g" d="M0 0H1200V22Q1162.5 44 1125 22Q1087.5 44 1050 22Q1012.5 44 975 22Q937.5 44 900 22Q862.5 44 825 22Q787.5 44 750 22Q712.5 44 675 22Q637.5 44 600 22Q562.5 44 525 22Q487.5 44 450 22Q412.5 44 375 22Q337.5 44 300 22Q262.5 44 225 22Q187.5 44 150 22Q112.5 44 75 22Q37.5 44 0 22V0Z"/></svg>
+  <div class="foot-in">
+    <p class="foot-line">سین سه دندانه دارد. هر سه سالم‌اند.</p>
+    <dl>
+      <div><dt>کلینیک</dt><dd>شیراز، خیابان عفیف‌آباد، کوچهٔ هفتم، پلاک ۱۲</dd></div>
+      <div><dt>ساعت کار</dt><dd>شنبه تا چهارشنبه ۹ تا ۲۰، پنجشنبه ۹ تا ۱۴</dd></div>
+      <div><dt>نوشتن به ما</dt><dd><a href="mailto:salam@sepidar.example" dir="ltr">salam@sepidar.example</a></dd></div>
+    </dl>
+  </div>
+  <div class="foot-mark"><svg class="mark" viewBox="0 0 134 104" aria-hidden="true"><path fill="currentColor" d="M106 54V23C106 5 116.1 5 118.0 14C119.9 5 130 5 130 23V54ZM77 54V23C77 5 87.1 5 89.0 14C90.9 5 101 5 101 23V54ZM48 54V23C48 5 58.1 5 60.0 14C61.9 5 72 5 72 23V54ZM48 48H122Q130 48 130 56Q130 64 122 64H48Z"/><path fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" d="M56 56C56 108 12 108 12 58"/></svg></div>
+  <p class="credit">طراحی و پیاده‌سازی توسط <a href="https://ravand.dev" target="_blank" rel="noopener">Ravand</a></p>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
