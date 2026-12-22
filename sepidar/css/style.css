@@ -203,6 +203,7 @@ input:focus-visible+span{outline:3px solid var(--ink);outline-offset:3px}
 .implant{height:420vh;background:var(--mint)}
 .imp-pin{position:sticky;top:var(--top);height:calc(100svh - var(--top));overflow:hidden;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:center;gap:2rem;padding:0 var(--pad)}
 .imp-pic{grid-column:2;grid-row:1;position:relative;height:100%;z-index:1}
+.imp-pic .ib{z-index:1}.imp-pic .ia{z-index:2}.imp-pic .ic{z-index:3}
 .imp-pic img{position:absolute;top:50%;left:50%;height:104%;width:auto;max-width:none;translate:-50% -50%;will-change:transform}
 .imp-gum{position:absolute;left:0;bottom:0;width:52%;height:46%;background:radial-gradient(circle,#dcae86 0 16%,transparent 17%) 0 0/2.1rem 2.1rem,radial-gradient(circle,#e4bd97 0 12%,transparent 13%) 1rem 1.2rem/2.9rem 2.6rem,#f4e3c8;border-top:4.2rem solid #ec8f94;border-start-end-radius:0;border-radius:0 3rem 0 0;translate:0 100%}
 .imp-txt{grid-row:1;grid-column:1;position:relative;z-index:2}
@@ -243,7 +244,7 @@ details p{max-width:42em;padding:.5rem 0 .4rem}
 /* appointment */
 .book-p{--bar:var(--mint);background:var(--mint)}
 .appt{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,29rem);gap:2rem 5rem;padding:2.2rem var(--pad) 9rem;align-items:start}
-.appt h1,.done h1{font-size:clamp(2.8rem,7vw,7rem);line-height:1.2}
+.appt h1,.done h2{font-size:clamp(2.8rem,7vw,7rem);line-height:1.2}
 .appt fieldset{margin-top:2.4rem}
 .appt legend{font-weight:900;font-size:1.55rem;margin-bottom:.8rem}
 .opts,.hours{display:flex;flex-wrap:wrap;gap:.6rem}
