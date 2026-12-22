@@ -54,7 +54,7 @@ RENDER_OUT=/tmp/renders python tahvil_stills.py haftsin
 ```
 
 Name one picture, several, or none for all. `RENDER_Q=0.3 RENDER_SAMPLES=16` gives a quick preview. A full-size picture
-takes roughly 2 to 10 minutes on four processor cores.
+takes roughly 2 to 20 minutes on four processor cores.
 
 ## Licences
 
