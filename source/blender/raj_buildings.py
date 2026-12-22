@@ -56,6 +56,11 @@ def template(bev):
                 c1, c2 = tuple(c1), tuple(c2)
                 f.append([idx[c1, o[0]], idx[c1, o[1]], idx[c2, o[1]], idx[c2, o[0]]])
     tri = [[idx[c, 0], idx[c, 1], idx[c, 2]] for c in cs]
+    pt = lambda i: np.array(v[i][0], float) - .1 * np.array([0 if q == v[i][1] else v[i][0][q] for q in range(3)])     # a unit brick with its bevel
+    def out(q):                                                                      # every face winds so that it looks outward
+        a, b, c = [pt(i) for i in q[:3]]
+        return q if np.cross(b - a, c - b) @ sum(pt(i) for i in q) > 0 else q[::-1]
+    f = [out(q) for q in f]; tri = [out(q) for q in tri]
     return v, f, tri
 
 
@@ -75,10 +80,14 @@ def bricks(name, items, m, size=(BW, BD, BH), bev=.0035, seed=1, jitter=1.0):
     loc *= 1 + rng.normal(0, .006 * jitter, (k, 1, 3))
     yaw = it[:, 3] + rng.normal(0, .008 * jitter, k); p = it[:, 6] + rng.normal(0, .004 * jitter, k); ro = it[:, 7]
     cy, sy, cp, sp, cr, sr = np.cos(yaw), np.sin(yaw), np.cos(p), np.sin(p), np.cos(ro), np.sin(ro)
-    x, y, z = loc[..., 0], loc[..., 1], loc[..., 2]
-    x, z = x * cp[:, None] + z * sp[:, None], -x * sp[:, None] + z * cp[:, None]
-    y, z = y * cr[:, None] - z * sr[:, None], y * sr[:, None] + z * cr[:, None]
-    X = x * cy[:, None] - y * sy[:, None]; Y = x * sy[:, None] + y * cy[:, None]
+    def turn(q):
+        x, y, z = q[..., 0], q[..., 1], q[..., 2]
+        x, z = x * cp[:, None] + z * sp[:, None], -x * sp[:, None] + z * cp[:, None]
+        y, z = y * cr[:, None] - z * sr[:, None], y * sr[:, None] + z * cr[:, None]
+        return x * cy[:, None] - y * sy[:, None], x * sy[:, None] + y * cy[:, None], z
+    X, Y, z = turn(loc)
+    face = np.zeros((24, 3)); face[np.arange(24), A] = C[np.arange(24), A]           # every corner looks the way its big face looks
+    nrm = np.stack(turn(np.repeat(face[None], k, 0)), -1).reshape(-1, 3)
     P = np.stack([X + it[:, 0:1], Y + it[:, 1:2] + rng.normal(0, .0016 * jitter, (k, 1)), z + it[:, 2:3]], -1).reshape(-1, 3)
     off = (np.arange(k) * 24)[:, None, None]
     Q = (np.array(f)[None] + off).reshape(-1, 4); T = (np.array(tri)[None] + off).reshape(-1, 3)
@@ -88,6 +97,7 @@ def bricks(name, items, m, size=(BW, BD, BH), bev=.0035, seed=1, jitter=1.0):
     me.polygons.add(len(Q) + len(T))
     me.polygons.foreach_set('loop_start', np.concatenate([np.arange(len(Q)) * 4, Q.size + np.arange(len(T)) * 3]))
     me.update(calc_edges=True)
+    me.normals_split_custom_set_from_vertices(nrm.astype(np.float32))      # flat faces, soft edges
     tone = np.where(it[:, 4] < 0, np.clip(rng.beta(2.6, 2, k), 0, 1), it[:, 4])
     tone[(rng.random(k) < .035) & (it[:, 4] < 0)] = 0
     at = me.attributes.new('tone', 'FLOAT', 'POINT'); at.data.foreach_set('value', np.repeat(tone, 24))
