@@ -18,6 +18,9 @@ Double-click any `index.html`. There is nothing to install or build.
 To publish, upload a site's folder as it is to any static host. Each folder is self-contained and uses no outside
 service, tracker or CDN.
 
+Each page has a preview picture for when its link is shared (`img/share.jpg`). Telegram, WhatsApp and others want its full
+address, so after publishing change `og:image` from `img/share.jpg` to `https://your-address/img/share.jpg`.
+
 ## Good to know
 
 - All five businesses are fictional. Addresses are invented and emails end in `.example`, so nothing can reach a real person.
