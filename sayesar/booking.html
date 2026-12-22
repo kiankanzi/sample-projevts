@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>رزرو | سایه‌سار</title>
+<meta name="description" content="رزرو اتاق در سایه‌سار یزد، با تقویم شمسی و شکل ماه در هر شب.">
+<meta name="theme-color" content="#16204f">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="booking">
+<a class="skip" href="#main">رفتن به محتوای اصلی</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><clipPath id="keel" clipPathUnits="objectBoundingBox"><path d="M0 1V.36C0 .22.09.175.22.12L.5 0 .78.12C.91.175 1 .22 1 .36V1Z"/></clipPath></svg>
+<header class="top">
+  <a class="logo" href="index.html" aria-label="سایه‌سار، صفحهٔ اصلی"><svg class="mark" viewBox="0 0 60 72" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M4 72V28C4 17 11 14 18 11L30 5l12 6c7 3 14 6 14 17v44H46V31c0-6-4-8-8-10l-8-4-8 4c-4 2-8 4-8 10v41z"/><path fill="currentColor" d="M30 17l8 4c4 2 8 4 8 10v41z" opacity=".55"/></svg><span>سایه‌سار</span></a>
+  <button class="burger" aria-expanded="false" aria-controls="nav">فهرست</button>
+  <nav id="nav" aria-label="فهرست اصلی"><a href="rooms.html">اتاق‌ها</a><a href="index.html#cool">خنکای خانه</a><a href="index.html#town">محله</a></nav>
+  <a class="book" href="booking.html" aria-current=page>رزرو اتاق</a>
+</header>
+<main id="main">
+
+<form class="bk" novalidate>
+  <div class="bk-cal">
+    <h1>کدام شب می‌آیید؟</h1>
+    <p class="bk-hint" role="status">روز ورود را انتخاب کنید.</p>
+    <div class="cal-nav"><button type="button" class="prev" aria-label="ماه قبل">قبلی</button><button type="button" class="next" aria-label="ماه بعد">بعدی</button></div>
+    <div class="months"></div>
+    <p class="moon-key"><span><span class="mk" data-ph="0"></span> بی‌ماه، بهترین شب برای بام</span><span><span class="mk" data-ph=".5"></span> ماه کامل، حیاط روشن‌تر</span></p>
+  </div>
+  <div class="bk-side">
+    <fieldset class="pick"><legend>اتاق</legend>
+      <label><input type="radio" name="room" value="orsi" checked><img src="img/room-orsi.webp" alt="" width="1800" height="1200"><span>ارسی<small>۶٬۴۰۰٬۰۰۰ تومان</small></span></label>
+      <label><input type="radio" name="room" value="hoz"><img src="img/room-pool.webp" alt="" width="1800" height="1200"><span>حوض‌خانه<small>۹٬۸۰۰٬۰۰۰ تومان</small></span></label>
+      <label><input type="radio" name="room" value="bam"><img src="img/room-roof.webp" alt="" width="1800" height="1200"><span>بام<small>۷٬۲۰۰٬۰۰۰ تومان</small></span></label>
+    </fieldset>
+    <p class="err room-err" role="alert"></p>
+    <div class="guests"><span id="gl">مهمان</span><div role="group" aria-labelledby="gl"><button type="button" class="less" aria-label="یک نفر کمتر">−</button><output class="gn">۲</output><button type="button" class="more" aria-label="یک نفر بیشتر">+</button></div></div>
+    <div class="field"><label for="name">نام و نام خانوادگی</label><input id="name" name="name" autocomplete="name" aria-describedby="name-e"><p class="err" id="name-e"></p></div>
+    <div class="field"><label for="phone">شمارهٔ موبایل</label><input id="phone" name="phone" inputmode="tel" autocomplete="tel" dir="ltr" placeholder="۰۹۱۲ ۰۰۰ ۰۰۰۰" aria-describedby="phone-e"><p class="err" id="phone-e"></p></div>
+    <dl class="bill" aria-live="polite"></dl>
+    <button class="btn" type="submit">ثبت رزرو</button>
+  </div>
+</form>
+<section class="done" hidden tabindex="-1" aria-labelledby="dn"><div class="pic"><img alt="" width="1800" height="1200"></div><div><h2 id="dn">منتظرتان هستیم</h2><p class="done-t"></p><p class="done-moon"></p><button type="button" class="btn again">تغییر رزرو</button></div></section>
+
+</main>
+<footer class="foot">
+  <div class="stars" aria-hidden="true"></div>
+  <div class="foot-in">
+    <p class="foot-line">شب به خیر.</p>
+    <dl>
+      <div><dt>نشانی</dt><dd>یزد، محلهٔ فهادان، کوچهٔ هفت‌پیچ، خانهٔ سایه‌سار</dd></div>
+      <div><dt>ورود و خروج</dt><dd>ورود از ساعت ۱۴، خروج تا ۱۲</dd></div>
+      <div><dt>تماس</dt><dd><a href="mailto:salam@sayesar.example" dir="ltr">salam@sayesar.example</a></dd></div>
+    </dl>
+    <p class="credit">طراحی و پیاده‌سازی توسط <a href="https://ravand.dev" target="_blank" rel="noopener">Ravand</a></p>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

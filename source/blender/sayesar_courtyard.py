@@ -271,7 +271,7 @@ def build(hour):
         add = w.nodes.new('ShaderNodeVectorMath'); add.operation = 'ADD'
         w.links.new(sky.outputs[0], add.inputs[0]); w.links.new(rp.outputs[0], add.inputs[1]); w.links.new(add.outputs[0], bg.inputs[0])
         bg.inputs[1].default_value = .6; sun(48, 232, .5, '#9db4ff', 1); vs.exposure = .7
-    camera((0, -7.2, 2.35), (0, 14, 4.15), 27)
+    camera((0, -7.2, 2.35), (0, 14, 4.15), 26, shift=(0, .075))
 
 
 for h in ("dawn", "noon", "late", "dusk", "night") if __name__ == "__main__" else ():
