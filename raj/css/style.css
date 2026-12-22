@@ -142,7 +142,7 @@ figcaption{padding:.9rem var(--pad);color:var(--soft)}
 .people li{grid-column:span 2;padding:0 1.6rem}
 .people li:nth-child(1){grid-column:1/span 2}.people li:nth-child(4){grid-column:2/span 2}
 .people li:nth-child(-n+3){margin-inline-start:0}
-.people img{-webkit-mask:linear-gradient(#000 86%,transparent);mask:linear-gradient(#000 86%,transparent);width:112%;max-width:none;margin:0 -6% -.6rem;transition:translate .35s cubic-bezier(.2,.8,.2,1)}
+.people img{-webkit-mask:linear-gradient(transparent,#000 9%,#000 86%,transparent),linear-gradient(90deg,transparent,#000 7%,#000 88%,transparent);-webkit-mask-composite:source-in;mask:linear-gradient(transparent,#000 9%,#000 86%,transparent),linear-gradient(90deg,transparent,#000 7%,#000 88%,transparent);mask-composite:intersect;width:112%;max-width:none;margin:0 -6% -.6rem;transition:translate .35s cubic-bezier(.2,.8,.2,1)}
 .people li:hover img{translate:0 -.7rem}
 .people h3{font-size:1.75rem}.role{color:var(--blue);font-weight:500}
 .steps{background:var(--brick);display:grid;grid-template-columns:1fr 2.4fr;gap:3vw;padding:5.5rem 0 5.5rem;overflow:hidden}
