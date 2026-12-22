@@ -72,7 +72,8 @@ small{font-size:.8em;font-weight:400}
 .stick{position:sticky;top:0;height:100svh;overflow:hidden}
 .track{display:flex;height:100%;width:max-content;will-change:transform}
 .stop{position:relative;width:88vw;height:100%;background:var(--bg);color:var(--ink);flex:none}
-.stop .city{position:absolute;top:8vh;inset-inline-start:var(--pad);font-size:min(27vh,15vw);line-height:1.9;font-weight:500;z-index:1;white-space:nowrap}
+.stop .city{position:absolute;top:8vh;inset-inline-start:var(--pad);font-size:calc(min(27vh,15vw)*var(--k,1));line-height:1.9;font-weight:500;z-index:1;white-space:nowrap}
+#stop-5 .city{--k:.76}#stop-7 .city{--k:.88}
 .stop .plate{position:absolute;width:min(76vh,47vw);top:50%;inset-inline-end:7vw;translate:0 -52%;z-index:2}
 .stop:nth-child(even) .plate{translate:0 -47%}
 .about{position:absolute;bottom:17vh;inset-inline-start:var(--pad);width:min(24rem,30vw);z-index:3}

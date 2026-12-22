@@ -84,7 +84,7 @@
 
     // out of the way while reading, back as soon as you scroll up
     const down = y > last + 2, up = y < last - 2;
-    if (inside || y < vh * .4) top.classList.remove('away', 'solid');
+    if (inside || y < 30) top.classList.remove('away', 'solid');
     else if (down) top.classList.add('away');
     else if (up) { top.classList.remove('away'); top.classList.add('solid'); }
     if (bar) top.style.setProperty('--bar', getComputedStyle(bar.closest('.foot') || bar).backgroundColor);

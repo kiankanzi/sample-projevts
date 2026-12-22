@@ -122,7 +122,7 @@
     if (day) { const c = drawDay(vh); if (c) { ink = c; inside = true; } }
     if (gift && !calm) { const r = gift.getBoundingClientRect(); if (r.top < vh && r.bottom > -300) { sunX = .95 - clamp((vh - r.top) / (vh + r.height)) * .95; cast(); } }
     if (ink) top.style.setProperty('--ink', ink);
-    if (inside || y < vh * .3) top.classList.remove('away', 'solid');
+    if (inside || y < 30) top.classList.remove('away', 'solid');
     else if (y > last + 2) top.classList.add('away');
     else if (y < last - 2) { top.classList.remove('away'); top.classList.add('solid'); }
     if (bar) { const c = getComputedStyle(bar).backgroundColor; top.style.setProperty('--bar', /, 0\)$/.test(c) ? getComputedStyle(document.body).backgroundColor : c); }
