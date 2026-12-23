@@ -18,8 +18,11 @@ Double-click any `index.html`. There is nothing to install or build.
 To publish, upload a site's folder as it is to any static host. Each folder is self-contained and uses no outside
 service, tracker or CDN.
 
-Each page has a preview picture for when its link is shared (`img/share.jpg`). Telegram, WhatsApp and others want its full
-address, so after publishing change `og:image` from `img/share.jpg` to `https://your-address/img/share.jpg`.
+On Vercel, make one project per site from this repository: set **Root Directory** to the site's folder, leave the framework
+on **Other**, and name the project `golpar-ravand`, `sayesar-ravand`, `raj-ravand`, `sepidar-ravand` or `tahvil-ravand`.
+
+Each page has a preview picture for when its link is shared. Telegram, WhatsApp and others need its full address, so
+`og:image` points to `https://<site>-ravand.vercel.app/img/share.jpg`. If a site moves to another address, change it there.
 
 ## Good to know
 
